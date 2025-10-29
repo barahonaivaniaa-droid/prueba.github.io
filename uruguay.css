@@ -1,0 +1,142 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+    font-family:'Monserrat'; 
+    background: linear-gradient(to right,rgba(61, 69, 141, 0.822), #d7e60acb, #b8d6eb, #f5f7f8);
+    color:#a3b9d1;
+
+}
+
+
+
+.encabezado {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    background-color:rgba(102, 112, 252, 0.678);
+    padding: 20px;
+    width: 100%;
+    
+
+}
+
+.encabezado__nombre{
+    font-size: 24px;
+    font-weight: bold;
+    color: rgb(2, 0, 94);
+    align-items: center;
+    text-align: center;
+    margin-bottom: 30px;
+    text-align: center;
+    
+    
+}
+
+.nav__enca{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+
+.enlaces button {
+    
+    left: 200px;
+    text-decoration: none;
+    color: rgb(2, 0, 94);
+    font-weight: bold;
+    background-color: rgb(62, 85, 190);
+    padding: 10px 20px;
+    border-radius: 14px;
+    display: inline-block;
+    
+}
+
+.conteiner__img{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+.logo{
+    width: 100px;
+    height: 100px;
+
+}
+
+
+.carousel{
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    
+}
+
+.carousel-slide{
+    flex: 1 0 auto;
+    margin: 50px 0px 0px;
+    background-color: black;
+    width: 500px;
+    height: 350px;
+}
+
+.carousel-slide img{
+    width: 500px;
+    height: 350px;
+}
+
+
+
+.caja__prin{
+    display: flex;
+    gap: 20px;
+
+}
+.info{
+    margin: 30px 20px;
+    color: rgb(2, 0, 94);
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.educacion{
+    margin: 20px 40px;
+}
+
+.list__edu{
+    margin: 10px;
+}
+.info__general{
+    margin: 10px;
+}
+
+.educacion{
+    padding: 20px 20px;
+}
+
+.info{
+    padding: 10px 10px;
+}
+
+.pie{
+    background-color: rgba(61, 69, 141, 0.822);
+    color: rgb(2, 0, 94);
+    padding: 40px;
+    text-align: center;
+    margin-top: 0;
+}
+
+
+
+
+
+
